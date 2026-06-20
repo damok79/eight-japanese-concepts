@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eight Japanese Concepts</title>
+<meta name="description" content="Eight essential Japanese concepts — their kanji, meaning, and history.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f4f1ea; --paper:#fbfaf6; --ink:#2b2622; --muted:#6b635a; --line:#e4ded2;
+    --c-mind:#2f6f9e; --c-mind-bg:#e9f1f7;
+    --c-craft:#b07410; --c-craft-bg:#f7efe1;
+    --c-body:#3f7a3c; --c-body-bg:#ecf3e8;
+    --accent:#9a3b2e;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#1c1a17; --paper:#262320; --ink:#ece7df; --muted:#a79e92; --line:#3a3530;
+      --c-mind:#8ec0e6; --c-mind-bg:#22323e;
+      --c-craft:#e6b463; --c-craft-bg:#3a3120;
+      --c-body:#9ecb8e; --c-body-bg:#27321f;
+      --accent:#e0917f;
+    }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:980px;margin:0 auto;padding:72px 24px 96px}
+  header{text-align:center;margin-bottom:8px}
+  .mark{font-family:"Noto Serif JP",serif;font-size:30px;color:var(--accent);letter-spacing:.18em;margin-bottom:18px}
+  h1{font-family:"Noto Serif JP",serif;font-weight:500;font-size:clamp(30px,5vw,46px);margin:0 0 14px;letter-spacing:.01em}
+  .lede{max-width:620px;margin:0 auto;color:var(--muted);font-size:17px}
+  .legend{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;margin:34px 0 44px;font-size:14px;color:var(--muted)}
+  .legend span{display:inline-flex;align-items:center;gap:8px}
+  .dot{width:11px;height:11px;border-radius:3px;display:inline-block}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:26px 26px 24px;position:relative;overflow:hidden}
+  .card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--bar)}
+  .head{display:flex;align-items:center;gap:16px;margin-bottom:16px}
+  .tile{width:62px;height:62px;flex:none;border-radius:12px;display:flex;align-items:center;justify-content:center;font-family:"Noto Serif JP",serif;font-weight:500;font-size:24px;line-height:1.1;text-align:center;background:var(--tilebg);color:var(--tilefg)}
+  .tile.sm{font-size:17px}
+  .name{font-family:"Noto Serif JP",serif;font-size:22px;font-weight:500;margin:0}
+  .gloss{font-size:14px;color:var(--muted);margin:2px 0 0}
+  .body{font-size:15px;color:var(--ink);opacity:.92;margin:0 0 16px}
+  .pill{font-size:12.5px;font-weight:500;padding:4px 12px;border-radius:20px;background:var(--tilebg);color:var(--tilefg)}
+  .mind{--bar:var(--c-mind);--tilebg:var(--c-mind-bg);--tilefg:var(--c-mind)}
+  .craft{--bar:var(--c-craft);--tilebg:var(--c-craft-bg);--tilefg:var(--c-craft)}
+  .body-g{--bar:var(--c-body);--tilebg:var(--c-body-bg);--tilefg:var(--c-body)}
+  footer{text-align:center;color:var(--muted);font-size:13.5px;margin-top:54px;line-height:1.6}
+  footer a{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="mark">八</div>
+    <h1>Eight Japanese Concepts</h1>
+    <p class="lede">Eight small ideas, drawn from Zen, the tea ceremony and centuries of everyday wisdom, that quietly reshape how a day is lived.</p>
+  </header>
+
+  <div class="legend">
+    <span><i class="dot" style="background:var(--c-mind)"></i> Mindset</span>
+    <span><i class="dot" style="background:var(--c-craft)"></i> Craft &amp; care</span>
+    <span><i class="dot" style="background:var(--c-body)"></i> Body &amp; gratitude</span>
+  </div>
+
+  <div class="grid">
+    <article class="card mind">
+      <div class="head"><div class="tile">改善</div><div><p class="name">Kaizen</p><p class="gloss">Continuous improvement</p></div></div>
+      <p class="body">Means “change for the better.” Refined inside the post-war Toyota Production System and taken global by Masaaki Imai in 1986. As a habit: 1% better today, compounded.</p>
+      <span class="pill">Post-war Japan</span>
+    </article>
+
+    <article class="card mind">
+      <div class="head"><div class="tile sm">生き甲斐</div><div><p class="name">Ikigai</p><p class="gloss">A reason to get up</p></div></div>
+      <p class="body">An old everyday word given depth by psychiatrist Mieko Kamiya in 1966, then carried west by Okinawan longevity research. The famous four-circle diagram is a later Western add-on.</p>
+      <span class="pill">1966 onward</span>
+    </article>
+
+    <article class="card mind">
+      <div class="head"><div class="tile">侘寂</div><div><p class="name">Wabi-sabi</p><p class="gloss">Beauty in imperfection</p></div></div>
+      <p class="body">Born of Zen and the tea ceremony. Wabi (humble simplicity) and sabi (the grace of age) were drawn together by the 16th-century tea master Sen no Rikyū.</p>
+      <span class="pill">16th century</span>
+    </article>
+
+    <article class="card craft">
+      <div class="head"><div class="tile sm">金継ぎ</div><div><p class="name">Kintsugi</p><p class="gloss">Mending with gold</p></div></div>
+      <p class="body">Tradition dates it to the late 1400s, when a shogun’s cracked bowl returned stapled with ugly metal — prompting artisans to devise a repair that honours the break in gold.</p>
+      <span class="pill">Late 1400s</span>
+    </article>
+
+    <article class="card craft">
+      <div class="head"><div class="tile sm">思いやり</div><div><p class="name">Omoiyari</p><p class="gloss">Anticipating others’ needs</p></div></div>
+      <p class="body">The quiet act of sensing what someone needs before they ask. It is the engine behind omotenashi, the hospitality rooted in the host’s attentiveness in the tea ceremony.</p>
+      <span class="pill">Tea-ceremony roots</span>
+    </article>
+
+    <article class="card body-g">
+      <div class="head"><div class="tile">森林浴</div><div><p class="name">Shinrin-yoku</p><p class="gloss">Forest bathing</p></div></div>
+      <p class="body">The most precisely dated of the eight: coined in 1982 by Japan’s Forestry Agency. Later research linked time among trees to lower stress and a stronger immune response.</p>
+      <span class="pill">1982</span>
+    </article>
+
+    <article class="card body-g">
+      <div class="head"><div class="tile sm">腹八分目</div><div><p class="name">Hara hachi bu</p><p class="gloss">Eat to 80% full</p></div></div>
+      <p class="body">A Confucian-flavoured maxim long tied to Okinawan longevity, captured in Kaibara Ekiken’s 1713 health classic Yōjōkun: stop before you are full.</p>
+      <span class="pill">1713 onward</span>
+    </article>
+
+    <article class="card body-g">
+      <div class="head"><div class="tile sm">いただきます</div><div><p class="name">Itadakimasu</p><p class="gloss">Daily gratitude</p></div></div>
+      <p class="body">The thanks spoken before a meal, from the humble verb itadaku, “to receive.” It carries a Buddhist gratitude to every life and effort that made the food possible.</p>
+      <span class="pill">Buddhist roots</span>
+    </article>
+  </div>
+
+  <footer>
+    Drawn from the video “8 Tiny Japanese Habits That Make a Massive Difference.”<br>
+    The exact eight will be confirmed once the video transcript is generated.
+  </footer>
+</div>
+</body>
+</html>
